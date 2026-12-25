@@ -1,6 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=24mm]{geometry}
 \usepackage{fontspec}
+\usepackage{graphicx}
 \usepackage[norsk,provide=*]{babel}
 \usepackage{fancyvrb}
 \usepackage[hidelinks,breaklinks]{hyperref}
@@ -61,13 +62,45 @@
 }
 \hypersetup{pdftitle={Heinz Flug – Usenet-innlegg},pdfauthor={Heinz Flug}}
 \begin{document}
+% Forsiden. Legg illustrasjonen i forside.pdf eller forside.png.
+\thispagestyle{empty}
 \begin{center}
+  \vspace*{22mm}
   {\Huge Heinz Flug\par}
   \medskip
   {\Large Usenet-innlegg\par}
   \smallskip
-  1996–2001
+  1996–2001\par
+  \vspace{16mm}
+  \IfFileExists{forside.pdf}{%
+    \includegraphics[width=0.78\textwidth,height=108mm,keepaspectratio]{forside.pdf}%
+  }{%
+    \IfFileExists{forside.png}{%
+      \includegraphics[width=0.78\textwidth,height=108mm,keepaspectratio]{forside.png}%
+    }{%
+      \vspace*{108mm}%
+    }%
+  }%
 \end{center}
+\clearpage
+
+% Kolofon.
+\thispagestyle{empty}
+\begingroup
+\setlength{\parindent}{0pt}
+\vspace*{32mm}
+{\Large Kolofon\par}
+\bigskip
+Heinz Flug\par
+Usenet-innlegg\par
+1996–2001\par
+\bigskip
+Innholdet er public domain.\par
+Utvalg ved Rolf Lindgren.\par
+Ansvarlig utgiver er Grendel evidensbasert psykologi AS.\par
+\endgroup
+\clearpage
+
 \tableofcontents
 \clearpage
 \begin{Innleggsblokk}{The Est}{14.07.1996}{https://groups.google.com/g/no.test/c/hxHCha0SQ4I/m/sehAcX9qZy0J}

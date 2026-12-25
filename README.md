@@ -1,8 +1,17 @@
 # Heinz Flug – Usenet-innlegg
 
 Samlingen har 342 Usenet-innlegg fra 1996–2001, satt med XeLaTeX.
+Først kommer forsiden og kolofonen, deretter innholdsfortegnelsen.
 Etter innleggene står et temaregister. Hver overskrift er et tema,
 og under står de innleggene som hører til. Et innlegg kan stå flere steder.
+
+Forsiden har plass til en illustrasjon. Legg den inn som `forside.pdf`
+eller `forside.png` i denne mappen, så tar kompileringen den med.
+Uten fila står tittelen øverst, og feltet under er tomt.
+
+Kolofonen sier at innholdet er public domain, at utvalget er ved
+Rolf Lindgren, og at ansvarlig utgiver er Grendel evidensbasert
+psykologi AS.
 
 ## Kompilering
 
