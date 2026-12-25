@@ -1,0 +1,15 @@
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
+*.synctex.gz
+
+# Sabon LT Std er ikke fri programvare og skal ikke ligge i repoet.
+SabonLTStd-*.otf
+fonts/
+
+
+# Local Variables:
+# mode: gitignore
+# End:
