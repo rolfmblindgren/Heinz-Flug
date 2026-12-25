@@ -11,7 +11,7 @@ Uten fila står tittelen øverst, og feltet under er tomt.
 
 Kolofonen sier at innholdet er public domain, at utvalget er ved
 Rolf Lindgren, og at ansvarlig utgiver er Grendel evidensbasert
-psykologi AS.
+psykologi AS. Nederst står en kort note om XeLaTeX og fontene.
 
 ## Kompilering
 
