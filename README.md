@@ -2,7 +2,7 @@
 
 Samlingen har 342 Usenet-innlegg fra 1996–2001, satt med XeLaTeX.
 Først kommer forsiden og kolofonen, deretter innholdsfortegnelsen.
-Etter innleggene står et temaregister. Hver overskrift er et tema,
+Etter innleggene står etterordet «Frustrasjonens former» og et temaregister. Hver overskrift er et tema,
 og under står de innleggene som hører til. Et innlegg kan stå flere steder.
 
 Forsiden har plass til en illustrasjon. Legg den inn som `forside.pdf`
