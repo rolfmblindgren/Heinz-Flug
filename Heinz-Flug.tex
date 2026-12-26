@@ -39,6 +39,14 @@
 }
 % Fancyvrb bruker disse straffene til å holde de to første og
 % de to siste linjene sammen når et langt innlegg må deles.
+% Datoen vises under emnetittelen; den numeriske datoen beholdes i kilden.
+\newcommand{\Innleggsdato}[1]{\InnleggsdatoDel#1\relax}
+\def\InnleggsdatoDel#1.#2.#3\relax{%
+  \number\numexpr#1\relax.\space
+  \ifcase\numexpr#2\relax\or januar\or februar\or mars\or april\or mai\or juni%
+    \or juli\or august\or september\or oktober\or november\or desember\fi
+  \space#3%
+}
 \newenvironment{Innleggsblokk}[3]{%
   \par
   \setbox\Innleggsboks=\vbox\bgroup
@@ -47,8 +55,9 @@
     \refstepcounter{innlegg}%
     \phantomsection
     \label{innlegg:\ifnum\value{innlegg}<100 0\fi\ifnum\value{innlegg}<10 0\fi\theinnlegg}%
-    \section*{\raggedright\href{#3}{#1 \textnormal{(#2)}}}%
-    \addcontentsline{toc}{section}{#1 (#2)}%
+    \section*{\raggedright\href{#3}{#1}\\[0.25ex]%
+      {\normalfont\fontsize{9}{11}\selectfont\itshape\Innleggsdato{#2}}}%
+    \addcontentsline{toc}{section}{#1}%
 }{%
     \par
   \egroup
