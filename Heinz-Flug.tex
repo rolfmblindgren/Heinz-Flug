@@ -4,6 +4,8 @@
 \usepackage{graphicx}
 \usepackage[norsk,provide=*]{babel}
 \usepackage{fancyvrb}
+\usepackage{xcolor}
+\usepackage{etoolbox}
 \usepackage[hidelinks,breaklinks]{hyperref}
 \usepackage[CJK]{ucharclasses}
 
@@ -117,6 +119,13 @@ Innleggene i Courier Prime, med åtte tegn per tabulatorstopp.\par
 
 \makeatletter
 \renewcommand{\@pnumwidth}{2em}
+% Diskrete prikkelinjer mellom emnetittel og sidetall.
+\patchcmd{\l@section}{\nobreak\hfil}{%
+  \nobreak\hskip.35em\relax
+  \leaders\hbox to 5pt{\hss{\normalfont\fontsize{6}{7}\selectfont
+    \color{black!30}.}\hss}\hfil
+  \hskip.15em\relax
+}{}{\PackageError{Heinz-Flug}{Kunne ikke sette prikkelinjer i innholdsfortegnelsen}{Kontroller definisjonen av l@section.}}
 \makeatother
 \tableofcontents
 \clearpage
