@@ -9,7 +9,7 @@
 
 % Kjør med XeLaTeX. Angi eventuelt stien til dine Sabon-filer her.
 \ifdefined\SabonPath
-  \setmainfont{SabonLTStd-Roman.otf}[Path=\SabonPath,BoldFont=SabonLTStd-Bold.otf]
+  \setmainfont{SabonLTStd-Roman.otf}[Path=\SabonPath,BoldFont=SabonLTStd-Bold.otf,ItalicFont=SabonLTStd-Italic.otf]
 \else
   \setmainfont{Latin Modern Roman}
 \fi
@@ -17,6 +17,8 @@
 \setmonofont{CourierPrime-Regular.ttf}[Ligatures=NoCommon]
 \newfontfamily\CJKfallback{FlugHan-Regular.otf}
 \setTransitionsForCJK{\begingroup\CJKfallback}{\endgroup}
+% Bruk eksplisitt fontbytte for enkelttegn i den redaksjonelle prosaen.
+\newcommand{\Boktegn}[1]{{\XeTeXinterchartokenstate=0\CJKfallback #1}}
 \DefineVerbatimEnvironment{Innlegg}{Verbatim}
   {fontsize=\small,tabsize=8,obeytabs=true}
 \raggedbottom
@@ -100,10 +102,13 @@ Ansvarlig utgiver er Grendel evidensbasert psykologi AS.\par
 Satt med XeLaTeX.\par
 Overskrifter og registre i Sabon LT Std.\par
 Innleggene i Courier Prime, med åtte tegn per tabulatorstopp.\par
-米 og 隐 i Flug Han.\par
+\Boktegn{米} og \Boktegn{隐} i Flug Han.\par
 \endgroup
 \clearpage
 
+\makeatletter
+\renewcommand{\@pnumwidth}{2em}
+\makeatother
 \tableofcontents
 \clearpage
 \begin{Innleggsblokk}{The Est}{14.07.1996}{https://groups.google.com/g/no.test/c/hxHCha0SQ4I/m/sehAcX9qZy0J}
@@ -10847,6 +10852,7 @@ Onkel Kristin er en klok mann.
 \end{Innlegg}
 \end{Innleggsblokk}
 
+\input{etterord}
 \input{temaregister}
 
 \end{document}
