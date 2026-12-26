@@ -126,8 +126,12 @@ Innleggene i Courier Prime, med åtte tegn per tabulatorstopp.\par
     \color{black!30}.}\hss}\hfil
   \hskip.15em\relax
 }{}{\PackageError{Heinz-Flug}{Kunne ikke sette prikkelinjer i innholdsfortegnelsen}{Kontroller definisjonen av l@section.}}
+% Vis kun hovedoverskriftene i innholdsfortegnelsen, men behold emnebokmerkene.
+\begingroup
+  \c@tocdepth=1\relax
+  \tableofcontents
+\endgroup
 \makeatother
-\tableofcontents
 \clearpage
 \begin{Innleggsblokk}{The Est}{14.07.1996}{https://groups.google.com/g/no.test/c/hxHCha0SQ4I/m/sehAcX9qZy0J}
 \begin{Innlegg}
