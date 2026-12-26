@@ -3,6 +3,8 @@
 *.out
 *.toc
 *.pdf
+*.bcf
+*.xml
 *.synctex.gz
 
 # Sabon LT Std er ikke fri programvare og skal ikke ligge i repoet.
